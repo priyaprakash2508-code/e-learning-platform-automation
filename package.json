@@ -1,0 +1,14 @@
+{
+  "name": "e-learning-platform-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio demonstration of Playwright UI automation for a fictional e-learning platform",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0"
+  }
+}
